@@ -1,6 +1,6 @@
 # Facial Recognition System
 
-A full-stack facial recognition and attendance tracking project with a Flask backend and React frontend.
+A full-stack facial recognition and attendance tracking project for classroom attendace with a Flask backend and React frontend.
 
 ## Tech Stack
 
